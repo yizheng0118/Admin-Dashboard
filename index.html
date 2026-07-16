@@ -9,28 +9,39 @@
     <div class="grid-container">
 
         <div class="left-sidebar">
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/dashboard"><h1>Dashboard</h1></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/home"><h2>Home</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/profile"><h2>Profile</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/messages"><h2>Messages</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/history"><h2>History</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/tasks"><h2>Tasks</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/communities"><h2>Communities</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/settings"><h2>Settings</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/support"><h2>Support</h2></div>
-            <div class="left-sidebar-tab"><img src="/images/left-sidebar/privacy"><h2>Privacy</h2></div>
+            <div class="left-sidebar-tab"><img src="./images/left-sidebar/view-dashboard.svg"><h2>Dashboard</h2></div>
+            <div class="group-one">
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/home.svg"><h3>Home</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/profile.svg"><h3>Profile</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/messages.svg"><h3>Messages</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/history.svg"><h3>History</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/tasks.svg"><h3>Tasks</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/communities.svg"><h3>Communities</h3></div>
+            </div>
+            <div class="group-two">
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/cog.svg"><h3>Settings</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/help-box.svg"><h3>Support</h3></div>
+                <div class="left-sidebar-tab"><img src="./images/left-sidebar/shield-alert.svg"><h3>Privacy</h3></div>
+            </div>
         </div>
 
         <div class="header">
-            <button>
-                <img src="/images/search">
-            </button>
-            <input type='text' class="search-bar">
-            <button>
-                <img src="/images/notification-bell">
-            </button>
-            <img src="/images/pfp">
-            <p>Hi there, name (@username)</p>
+            <div class="searchbar">
+                <img src="./images/search.svg">
+                <input type='text' class="search-bar">                
+            </div>
+
+            <div class="top-right-corner-wrapper">
+                <img src="./images/bell-ring-outline.svg">
+                <img id="top-right-corner-pfp" src="./images/pfp.svg">
+                <p>name</p>
+            </div>
+            
+            <div class="main-profile-card">
+                <img src="./images/pfp.svg">
+                <p>Hi there, <br> name (@username)</p>                
+            </div>
+
             <button class="header-buttons">New</button>
             <button class="header-buttons">Upload</button>
             <button class="header-buttons">Share</button>
@@ -38,50 +49,137 @@
 
         <div class="main-content">
             <h2>Your Projects</h2>
-            <div class="project-card">
-                <h3>Super Cool Project</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident veniam quidem deleniti! 
-                    Error molestiae cupiditate asperiores fugit quidem soluta maiores quo eveniet alias, 
-                    voluptatibus aspernatur nemo dolorum libero quis praesentium!</p>
-            </div>
-            <div class="project-card">
-                <h3>Super Cool Project</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident veniam quidem deleniti! 
-                    Error molestiae cupiditate asperiores fugit quidem soluta maiores quo eveniet alias, 
-                    voluptatibus aspernatur nemo dolorum libero quis praesentium!</p>
-            </div>
-            <div class="project-card">
-                <h3>Super Cool Project</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident veniam quidem deleniti! 
-                    Error molestiae cupiditate asperiores fugit quidem soluta maiores quo eveniet alias, 
-                    voluptatibus aspernatur nemo dolorum libero quis praesentium!</p>
-            </div>
-            <div class="project-card">
-                <h3>Super Cool Project</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident veniam quidem deleniti! 
-                    Error molestiae cupiditate asperiores fugit quidem soluta maiores quo eveniet alias, 
-                    voluptatibus aspernatur nemo dolorum libero quis praesentium!</p>
+            <div class="main-content-wrapper">
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3>Lorem Ipsum Dolor</h3>
+                        <p> Sit amet consectetur adipiscing elit distinctio consectetur molestias minim in est qui 
+                            id ducimus voluptatum in mollit quas rerum facere quo in officia ipsum qui occaecat deserunt optio at ut 
+                            praesentium dolorem anim aute distinctio ut pariatur harum qui deleniti lorem provident eum non vel
+                        </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3>Facere Ea Sunt Culpa Occaecat</h3>
+                        <p> Ipsum ad sint et sint nulla cillum ut cupiditate id lorem vel 
+                            ducimus nihil nostrud expedita incididunt ea quis qui provident incididunt est consequat aliqua 
+                            dolore excepteur quos </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div> 
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3> Consequatur Eu Maxime</h3>
+                        <p> Dolor consequatur sunt cum nobis velit non voluptatum 
+                            in aute do placeat est non incididunt sed atque eiusmod omnis deleniti id id corrupti culpa 
+                            qui assumenda assumenda corrupti et blanditiis officia consectetur minus facere dolore ex sint 
+                            cillum omnis qui non quo est omnis aute nulla voluptas maxime eligendi dolor consequat</p>
+                    </div>
+                        <div class="project-card-icon-bar">
+                            <img src="./images/heart.svg">
+                            <img src="./images/comment.svg">
+                            <img src="./images/share.svg">                            
+                        </div>                                            
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3>In Enim Nobist</h3>
+                        <p> Occaecat mollit libero et dolorem deserunt ipsum libero fugiat dolor magna facilis libero 
+                            excepturi et aute id omnis laborum ducimus deserunt vel qui animi qui commodo odio omnis 
+                            nulla minus laborum voluptas provident dolore tempore dolorum anim ullamco ut est 
+                        </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3>Sunt Ex Quo</h3>
+                        <p> Magna blanditiis voluptas illum velit distinctio adipiscing possimus occaecat 
+                            et nisi et provident animi eiusmod aute in optio fugiat tempore
+                        </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3>Accusamus Elit Sit Offici</h3>
+                        <p> A est et imperdiet est in elit pariatur consectetur sint enim expedita nisi nostrud sed 
+                            laborum accusamus praesentium dolor quos provident omnis esse at pariatur amet dolore 
+                            autem blanditiis soluta nobis do quo repellendus quo amet in magna
+                        </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3>In Ducimus Praesentium Ess</h3>
+                        <p> E qui ut voluptas quod sint atque assumenda blanditiis maxime rerum quod deserunt 
+                            animi velit tempor temporibus aut ex libero ex nihil expedita amet incididunt 
+                            in minus laborum vero qui tempor nihil laborum
+                        </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-text">
+                        <h3> Nihil Et Illum Sunt</h3>
+                        <p> Est ipsum consequat occaecat mollitia ex labore id praesentium fugiat est optio 
+                            reprehenderit fuga assumenda deserunt assumenda expedita ea ut tempore tempore fuga 
+                            sit id eos dignissimos in veniam cupiditate sint culpa provident aute ut dolorum
+                        </p>
+                    </div>
+                    <div class="project-card-icon-bar">
+                        <img src="./images/heart.svg">
+                        <img src="./images/comment.svg">
+                        <img src="./images/share.svg">                            
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="right-sidebar">
+            <h3>Announcements</h3>
             <div class="announcements">
-                <h3>Announcements</h3>
-                <div class="annoucements-card">
+                <div class="announcement-card">
                     <p><strong>Site Maintenance</strong><br>
                         Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur vel illo ipsum
                     </p>
-                </div>
-                <div class="annoucements-card">
-                    <p><strong>Community Day</strong><br>
-                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur vel illo ipsum
+                    <hr>
+                    <p><strong>Updated Privacy Policy</strong><br>
+                        Velit quia totam, laudantium praesentium suscipit impedit minima enim magnam laboriosam. Consectetur, minima numquam!
                     </p>
                 </div>
             </div>
+            <h3>Trending</h3>
             <div class="trending">
-                <h3>Trending</h3>
                 <div class="trending-card">
-                    <img src="/images/pfp2">
+                    <img src="./images/pfp.svg">
                     <p>@user2<br>World Peace Builder</p>
                 </div>
             </div>
